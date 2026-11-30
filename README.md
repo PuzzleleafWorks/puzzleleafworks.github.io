@@ -1,2 +1,2 @@
 # puzzleleafworks.github.io
-Strony akcji Puzzleleaf Works (darmowe kolorowanki, alendarze)
+Strony akcji Puzzleleaf Works (darmowe kolorowanki, kalendarze)
