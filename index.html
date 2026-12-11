@@ -147,5 +147,24 @@ document.querySelectorAll('.kar').forEach(function(k){
   idz(0);start();
 });
 </script>
+<!-- LICZNIK: GoatCounter (bez ciasteczek, bez danych osobowych). Panel: https://puzzleleafworks.goatcounter.com
+     Źródła wejść: ?z=qr (kod QR) i ?z=social albo wejście z IG/FB/TikTok/Threads/Pinterest -> po jednym liczniku. -->
+<script>window.goatcounter={path:function(){return location.pathname||'/'}};</script>
+<script data-goatcounter="https://puzzleleafworks.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+(function(){
+  var z=null;try{z=new URLSearchParams(location.search).get('z')}catch(e){}
+  var r=document.referrer||'',src=null;
+  if(z==='qr')src='qr';
+  else if(z==='social'||/(instagram|facebook|fb\.|tiktok|threads|pinterest|pin\.it)/i.test(r))src='social';
+  if(z&&history.replaceState)history.replaceState(null,'',location.pathname+location.hash);
+  if(!src)return;
+  var n=0;(function wyslij(){
+    var g=window.goatcounter;
+    if(g&&g.count){g.count({path:src==='qr'?'wejscie-z-kodu-QR':'wejscie-z-social-media',title:src==='qr'?'Wejście z kodu QR':'Wejście z social media',event:true})}
+    else if(n++<50)setTimeout(wyslij,200);
+  })();
+})();
+</script>
 </body>
 </html>
